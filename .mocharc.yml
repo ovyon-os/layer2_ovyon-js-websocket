@@ -1,0 +1,6 @@
+# https://github.com/mochajs/mocha/blob/master/example/config/.mocharc.yml
+timeout: 100
+watch-files:
+  - "lib/*.ts"
+  - "test/*.ts"
+spec: test/*.spec.ts
